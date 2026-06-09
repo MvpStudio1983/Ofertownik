@@ -1,0 +1,2 @@
+"""Ofertownik konstrukcji stalowych."""
+
